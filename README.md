@@ -5,6 +5,9 @@
 ```sh
 git clone https://github.com/rickert157/checkDomainBlackList
 ```
+```sh
+cd checkDomainBlackList/
+```
 Ставим окружение
 ```sh
 python3 -m venv venv
